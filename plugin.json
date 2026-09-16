@@ -1,0 +1,22 @@
+{
+  "name": "agentic-coding",
+  "version": "1.0.0",
+  "description": "Socratic coaching skills and demand-driven infographic rules for Antigravity AI pair programming.",
+  "author": "mrgkumar",
+  "homepage": "https://github.com/mrgkumar/agentic-coding",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mrgkumar/agentic-coding.git"
+  },
+  "rules": [
+    "rules/AGENTS.md",
+    "rules/ascii_bullet_style.md"
+  ],
+  "skills": [
+    "skills/problem-framer",
+    "skills/solution-planner",
+    "skills/implementation-coach",
+    "skills/debug-coach",
+    "skills/verification-coach"
+  ]
+}
