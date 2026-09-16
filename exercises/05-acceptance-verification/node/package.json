@@ -1,0 +1,8 @@
+{
+  "name": "drill-05-node",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  }
+}
